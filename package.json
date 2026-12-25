@@ -1,0 +1,5 @@
+{"name":"isik-ustasi","version":"1.0.0","main":"main.js","author":"ben",
+"scripts":{"exe":"electron-builder --win portable --publish never"},
+"dependencies":{"@capacitor/android":"^7.0.0","@capacitor/core":"^7.0.0"},
+"devDependencies":{"@capacitor/cli":"^7.0.0","electron":"^37.0.0","electron-builder":"^26.0.0"},
+"build":{"appId":"com.benim.isikustasi","productName":"IsikUstasi","files":["main.js","www/**"]}}
